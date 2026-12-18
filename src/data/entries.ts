@@ -99,7 +99,7 @@ export const entries: Entry[] = [
       { type: 'ice', count: 6 },
       { type: 'dark', count: 5 },
       { type: 'fairy', count: 3 },
-      { type: 'icerocksteel', count: 1 },
+
     ],
   } },
   { id: 'jojo-s-bizarre-adventure', name: 'JoJo\'s Bizarre Adventure', folder: 'grande', sprites: 101, votes: 1, section: {
